@@ -90,7 +90,7 @@ Group Leader: Sharif
 | Member | Link |
 |---|---|
 | Member 1 | sharif: https://wad-assignment3-one.vercel.app
-| Member 2 | PLACEHOLDER: add Vercel URL after deploying |
+| Member 2 | shukria: ahttps://wad-practice-assignment3.vercel.app/
 | Member 3 | sayed mehmood: https://wad324-assignment3.vercel.app
 
 ## Bonus Implementations
