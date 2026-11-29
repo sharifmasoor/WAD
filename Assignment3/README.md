@@ -81,17 +81,17 @@ Group Leader: Sharif
 
 | Member | Link |
 |---|---|
-| Member 1 | PLACEHOLDER: add GitHub repository URL |
-| Member 2 | PLACEHOLDER: add GitHub repository URL |
-| Member 3 | PLACEHOLDER: add GitHub repository URL |
+| Member 1 |sharif : https://github.com/sharifmasoor/WAD.git |
+| Member 2 | shukria: https://github.com/shukriafarzan34-a11y/WAD-Practice
+| Member 3 | sayed mehmood: https://github.com/sayed-mehmood-07/WAD_324.git
 
 ## Vercel Deployment Links
 
 | Member | Link |
 |---|---|
-| Member 1 | PLACEHOLDER: add Vercel URL after deploying |
+| Member 1 | sharif: https://wad-assignment3-one.vercel.app
 | Member 2 | PLACEHOLDER: add Vercel URL after deploying |
-| Member 3 | PLACEHOLDER: add Vercel URL after deploying |
+| Member 3 | sayed mehmood: https://wad324-assignment3.vercel.app
 
 ## Bonus Implementations
 
